@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [tailwindcss()],
   server: {
     proxy: {
-      '/api': 'http://localhost:47821',
+      '/api': 'https://student-progress-tracking-system-1-apey.onrender.com',
     },
   },
 });
