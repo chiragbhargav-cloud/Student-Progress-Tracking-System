@@ -12,6 +12,7 @@ const configuredOrigins = (process.env.CLIENT_URL || 'http://localhost:5173,http
 const allowedOrigins = new Set([
   ...configuredOrigins,
   'https://chiragbhargav-cloud.github.io',
+  'https://student-progress-tracking-system-lui.vercel.app',
 ]);
 
 app.disable('x-powered-by');
