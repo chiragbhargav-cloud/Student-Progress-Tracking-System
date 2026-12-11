@@ -13,10 +13,13 @@ const allowedOrigins = new Set([
   ...configuredOrigins,
   'https://chiragbhargav-cloud.github.io',
   'https://student-progress-tracking-system-lui.vercel.app',
+  'https://student-progress-tracking-system-th.vercel.app',
+  'https://student-progress-tracking-system-tau.vercel.app',
 ]);
 
 app.disable('x-powered-by');
 app.use(cors({
+  credentials: true,
   origin(origin, callback) {
     if (!origin || allowedOrigins.has(origin)) return callback(null, true);
     return callback(new Error(`Origin ${origin} is not allowed by CORS.`));

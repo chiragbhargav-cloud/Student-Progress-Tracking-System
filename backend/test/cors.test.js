@@ -5,6 +5,8 @@ import app from '../src/app.js';
 const productionOrigins = [
   'https://chiragbhargav-cloud.github.io',
   'https://student-progress-tracking-system-lui.vercel.app',
+  'https://student-progress-tracking-system-th.vercel.app',
+  'https://student-progress-tracking-system-tau.vercel.app',
 ];
 
 test('allows browser requests from deployed frontend origins', async (context) => {
@@ -26,5 +28,6 @@ test('allows browser requests from deployed frontend origins', async (context) =
 
     assert.equal(response.status, 204);
     assert.equal(response.headers.get('access-control-allow-origin'), origin);
+    assert.equal(response.headers.get('access-control-allow-credentials'), 'true');
   }
 });
