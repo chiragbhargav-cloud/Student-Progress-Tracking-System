@@ -13,6 +13,6 @@ npm --prefix frontend install
 npm --prefix frontend run dev
 ```
 
-Open the URL Vite prints (usually `https://student-progress-tracking-system-1-apey.onrender.com`). Do not open `index.html` directly; Vite needs to serve the React entry point.
+Open the URL Vite prints (usually `http://localhost:5173`). Do not open `index.html` directly; Vite needs to serve the React entry point.
 
 To create a production build from the project root, run `npm --prefix frontend run build`.

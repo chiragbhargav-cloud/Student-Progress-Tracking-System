@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 
-const API_BASE = 'https://student-progress-tracking-system-1-apey.onrender.com/api';
+const API_BASE = 'https://student-progress-tracking-system-2.onrender.com/api';
 const BASE_COURSES = [
   'B.Tech', 'BCA', 'B.Sc', 'M.Tech', 'MCA',
   'BBA', 'BCom', 'MCom', 'MBA', 'BPharma', 'MPharma',
